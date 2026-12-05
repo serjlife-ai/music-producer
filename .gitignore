@@ -1,0 +1,23 @@
+# Системный мусор
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+
+# Личные данные артиста и медиа (остаются только на твоём компьютере)
+artist/ARTIST_BIBLE.md
+artist/SONIC_SHORTLIST.md
+artist/*.mp3
+artist/*.wav
+artist/*.png
+artist/*.jpg
+artist/*.jpeg
+artist/refs_*/
+
+tracks/**/*.wav
+tracks/**/*.mp3
+tracks/**/*.mp4
+tracks/**/*.mov
+tracks/**/*.m4a
+tracks/**/*.png
+tracks/**/*.jpg
